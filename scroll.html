@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>ToolTip</title>
+    <style>
+        .toolTip{
+            position: relative;
+        }
+        .tooltip-text{
+            visibility: hidden;
+            width: 200px;
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.377);
+            color: white;
+            padding: 12px;
+            border-radius: 6px;
+            position: absolute;
+            left: 30px;
+            top: 30px;
+            z-index: 1;
+        }
+        .toolTip:hover .tooltip-text{
+            visibility: visible;
+        }
+        .scroll{
+            width:280px;
+            height:80px;
+            background-color: aqua;
+            overflow: auto;
+            padding: 12px;
+            border-radius: 8px;
+            border: 2px solid chocolate;
+        }
+        
+    </style>
+</head>
+<body>
+    <i class="fa-brands fa-youtube" style="color: #d22828;"></i>
+    <a class="toolTip" href="https://www.youtube.com/" target="_blank">You Tube  <span class="tooltip-text">you tube is a social media</span></a><br><br>
+   
+    <div class="scroll">
+        How many views do you need to make $1000 on YouTube? Unfortunately, there's no standard for the number of views you need to make $1000. However, it's generally accepted that you'd probably need to hit around YouTube 500,000 views to earn $1000 from your channel.
+    </div>
+</body>
+</html>
